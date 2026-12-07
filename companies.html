@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Companies | NEXORA</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        .companies-header {
+            padding: 75px 8%;
+            text-align: center;
+            background: linear-gradient(135deg, #101b32, #1d2b45);
+            color: #fff;
+        }
+
+        .companies-header h1 {
+            font-size: 42px;
+            margin-bottom: 12px;
+        }
+
+        .companies-header p {
+            color: #b8c2d3;
+        }
+
+        .companies-container {
+            padding: 55px 8%;
+        }
+
+        .company-search {
+            max-width: 550px;
+            margin: 0 auto 40px;
+        }
+
+        .company-search input {
+            width: 100%;
+            padding: 16px 20px;
+            border: 1px solid #dce1e9;
+            border-radius: 10px;
+            font-size: 15px;
+            outline: none;
+            font-family: inherit;
+        }
+
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .company-card {
+            background: #fff;
+            border: 1px solid #e5e9f0;
+            border-radius: 15px;
+            padding: 28px;
+            transition: 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+        }
+
+        .company-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.09);
+            border-color: #9daec5;
+        }
+
+        .company-logo {
+            width: 65px;
+            height: 65px;
+            border: 1px solid #edf0f5;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 22px;
+            background: #fff;
+        }
+
+        .company-logo img {
+            width: 42px;
+            height: 42px;
+            object-fit: contain;
+        }
+
+        .company-card h3 {
+            font-size: 20px;
+            color: #14213a;
+            margin-bottom: 7px;
+        }
+
+        .company-location {
+            color: #7b8494;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .company-description {
+            color: #687386;
+            font-size: 14px;
+            line-height: 1.7;
+            min-height: 48px;
+        }
+
+        .company-jobs {
+            margin: 20px 0;
+            color: #34445f;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .company-jobs i {
+            margin-right: 7px;
+        }
+
+        .company-btn {
+            display: inline-block;
+            width: 100%;
+            text-align: center;
+            padding: 12px;
+            background: #14213a;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .company-btn:hover {
+            background: #344a6d;
+        }
+
+        .company-empty {
+            display: none;
+            text-align: center;
+            color: #7b8494;
+            padding: 35px;
+            grid-column: 1 / -1;
+        }
+
+        @media(max-width: 600px) {
+            .companies-header h1 {
+                font-size: 30px;
+            }
+
+            .companies-container {
+                padding: 40px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">NEXORA<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="companies.html" class="active">Companies</a>
+            <a href="auth.html">Login / Register</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="companies-header">
+        <h1>Explore Top Companies</h1>
+        <p>Discover leading companies and find your next career opportunity.</p>
+    </section>
+
+    <!-- Companies -->
+    <section class="companies-container">
+
+        <div class="company-search">
+            <input
+                type="text"
+                id="companySearch"
+                placeholder="Search companies..."
+                oninput="filterCompanies()"
+            >
+        </div>
+
+        <div class="company-grid" id="companyGrid">
+
+            <!-- Google -->
+            <div class="company-card" data-company="google">
+                <div class="company-logo">
+                    <img src="https://www.google.com/s2/favicons?domain=google.com&sz=128" alt="Google logo">
+                </div>
+                <h3>Google</h3>
+                <p class="company-location"><i class="fas fa-location-dot"></i> Pune, Maharashtra</p>
+                <p class="company-description">A global technology company building innovative products and digital solutions.</p>
+                <div class="company-jobs"><i class="fas fa-briefcase"></i> 3 Open Positions</div>
+                <a href="jobs.html" class="company-btn">Explore Jobs</a>
+            </div>
+
+            <!-- Microsoft -->
+            <div class="company-card" data-company="microsoft">
+                <div class="company-logo">
+                    <img src="https://www.google.com/s2/favicons?domain=microsoft.com&sz=128" alt="Microsoft logo">
+                </div>
+                <h3>Microsoft</h3>
+                <p class="company-location"><i class="fas fa-location-dot"></i> Mumbai, Maharashtra</p>
+                <p class="company-description">Empowering people and organizations through software, cloud and AI technology.</p>
+                <div class="company-jobs"><i class="fas fa-briefcase"></i> 2 Open Positions</div>
+                <a href="jobs.html" class="company-btn">Explore Jobs</a>
+            </div>
+
+            <!-- Amazon -->
+            <div class="company-card" data-company="amazon">
+                <div class="company-logo">
+                    <img src="https://www.google.com/s2/favicons?domain=amazon.com&sz=128" alt="Amazon logo">
+                </div>
+                <h3>Amazon</h3>
+                <p class="company-location"><i class="fas fa-location-dot"></i> Pune, Maharashtra</p>
+                <p class="company-description">A leading global company in e-commerce, cloud computing and digital services.</p>
+                <div class="company-jobs"><i class="fas fa-briefcase"></i> 2 Open Positions</div>
+                <a href="jobs.html" class="company-btn">Explore Jobs</a>
+            </div>
+
+            <!-- Infosys -->
+            <div class="company-card" data-company="infosys">
+                <div class="company-logo">
+                    <img src="https://www.google.com/s2/favicons?domain=infosys.com&sz=128" alt="Infosys logo">
+                </div>
+                <h3>Infosys</h3>
+                <p class="company-location"><i class="fas fa-location-dot"></i> Pune, Maharashtra</p>
+                <p class="company-description">A global IT services and consulting company delivering digital transformation.</p>
+                <div class="company-jobs"><i class="fas fa-briefcase"></i> 4 Open Positions</div>
+                <a href="jobs.html" class="company-btn">Explore Jobs</a>
+            </div>
+
+            <!-- TCS -->
+            <div class="company-card" data-company="tcs tata consultancy services">
+                <div class="company-logo">
+                    <img src="https://www.google.com/s2/favicons?domain=tcs.com&sz=128" alt="TCS logo">
+                </div>
+                <h3>TCS</h3>
+                <p class="company-location"><i class="fas fa-location-dot"></i> Mumbai, Maharashtra</p>
+                <p class="company-description">Tata Consultancy Services provides IT services, consulting and business solutions.</p>
+                <div class="company-jobs"><i class="fas fa-briefcase"></i> 5 Open Positions</div>
+                <a href="jobs.html" class="company-btn">Explore Jobs</a>
+            </div>
+
+            <!-- Wipro -->
+            <div class="company-card" data-company="wipro">
+                <div class="company-logo">
+                    <img src="https://www.google.com/s2/favicons?domain=wipro.com&sz=128" alt="Wipro logo">
+                </div>
+                <h3>Wipro</h3>
+                <p class="company-location"><i class="fas fa-location-dot"></i> Nashik, Maharashtra</p>
+                <p class="company-description">A technology services company focused on consulting and digital innovation.</p>
+                <div class="company-jobs"><i class="fas fa-briefcase"></i> 3 Open Positions</div>
+                <a href="jobs.html" class="company-btn">Explore Jobs</a>
+            </div>
+
+            <div class="company-empty" id="companyEmpty">
+                <i class="fas fa-building"></i>
+                <h3>No companies found</h3>
+                <p>Try searching with another company name.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h2>NEXORA<span>.</span></h2>
+        <p>Connecting talent with opportunity.</p>
+        <p class="copyright">© 2026 NEXORA. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function filterCompanies() {
+            const search = document.getElementById("companySearch").value.toLowerCase().trim();
+            const cards = document.querySelectorAll(".company-card");
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const company = card.dataset.company.toLowerCase();
+                const visible = company.includes(search);
+
+                card.style.display = visible ? "block" : "none";
+
+                if (visible) visibleCount++;
+            });
+
+            document.getElementById("companyEmpty").style.display =
+                visibleCount === 0 ? "block" : "none";
+        }
+    </script>
+
+</body>
+</html>

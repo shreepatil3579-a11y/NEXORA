@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Find Your Dream Job</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">NEXORA<span>.</span></a>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="jobs.html">Find Jobs</a>
+        <a href="companies.html">Companies</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a href="auth.html" class="login-btn">Login</a>
+        <a href="auth.html" class="primary-btn">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+</header>
+
+<main>
+<section class="hero">
+    <div class="hero-content">
+        <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> YOUR NEXT CHAPTER STARTS HERE</span>
+
+        <h1>Discover Your<br> <span>Dream Career.</span></h1>
+
+        <p>Find opportunities that match your ambition. Connect with leading companies and take the next step in your professional journey.</p>
+
+        <div class="hero-search">
+            <div class="search-field">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="homeSearch" placeholder="Job title or keyword">
+            </div>
+            <div class="search-field location-field">
+                <i class="fa-solid fa-location-dot"></i>
+                <select id="homeLocation">
+                    <option value="">All Locations</option>
+                    <option value="Pune">Pune</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Nashik">Nashik</option>
+                </select>
+            </div>
+            <button onclick="searchJobs()">Search Jobs <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+
+        <div class="popular-search">
+            <span>Popular:</span>
+            <a href="jobs.html">Web Developer</a>
+            <a href="jobs.html">UI/UX Designer</a>
+            <a href="jobs.html">Data Analyst</a>
+        </div>
+
+        <div class="hero-stats">
+            <div><h3>500+</h3><span>Active Jobs</span></div>
+            <div><h3>120+</h3><span>Companies</span></div>
+            <div><h3>1K+</h3><span>Job Seekers</span></div>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900" alt="Modern professional workspace">
+        <div class="floating-card">
+            <div class="floating-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <div><strong>New Opportunities</strong><small>Explore your future today</small></div>
+        </div>
+    </div>
+</section>
+
+<section class="companies-section">
+    <p>TRUSTED BY AMBITIOUS TEAMS</p>
+    <div class="company-logos">
+        <span><i class="fa-brands fa-google"></i> Google</span>
+        <span><i class="fa-brands fa-microsoft"></i> Microsoft</span>
+        <span><i class="fa-brands fa-amazon"></i> amazon</span>
+        <span><i class="fa-brands fa-meta"></i> Meta</span>
+        <span><i class="fa-brands fa-apple"></i> Apple</span>
+    </div>
+</section>
+
+<section class="featured-section">
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">EXPLORE OPPORTUNITIES</span>
+            <h2>Featured <span>Jobs</span></h2>
+            <p>Handpicked opportunities to help you grow.</p>
+        </div>
+        <a href="jobs.html" class="view-all">View All Jobs <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="job-grid">
+        <article class="job-card">
+            <div class="job-top">
+                <div class="job-company-icon google"><i class="fa-brands fa-google"></i></div>
+                <span class="job-type">Full Time</span>
+            </div>
+            <h3>Frontend Developer</h3>
+            <p class="company-name">Google · Pune</p>
+            <div class="job-tags"><span>React</span><span>JavaScript</span></div>
+            <div class="job-bottom">
+                <strong>₹5–8 LPA</strong>
+                <a href="jobs.html">Apply <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+
+        <article class="job-card">
+            <div class="job-top">
+                <div class="job-company-icon microsoft"><i class="fa-brands fa-microsoft"></i></div>
+                <span class="job-type">Full Time</span>
+            </div>
+            <h3>UI/UX Designer</h3>
+            <p class="company-name">Microsoft · Mumbai</p>
+            <div class="job-tags"><span>Figma</span><span>UI Design</span></div>
+            <div class="job-bottom">
+                <strong>₹6–9 LPA</strong>
+                <a href="jobs.html">Apply <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+
+        <article class="job-card">
+            <div class="job-top">
+                <div class="job-company-icon amazon"><i class="fa-brands fa-amazon"></i></div>
+                <span class="job-type">Remote</span>
+            </div>
+            <h3>Java Developer</h3>
+            <p class="company-name">Amazon · Nashik</p>
+            <div class="job-tags"><span>Java</span><span>Spring Boot</span></div>
+            <div class="job-bottom">
+                <strong>₹4–7 LPA</strong>
+                <a href="jobs.html">Apply <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div>
+        <span class="eyebrow">YOUR FUTURE AWAITS</span>
+        <h2>Ready to make your<br>next career move?</h2>
+        <p>Create your profile and discover opportunities built around your ambitions.</p>
+        <a href="auth.html" class="primary-btn">Create Free Account <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <i class="fa-solid fa-rocket cta-icon"></i>
+</section>
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">NEXORA<span>.</span></a>
+    <p>Connecting talent with opportunity. Build your future with NEXORA.</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="companies.html">Companies</a>
+        <a href="auth.html">Login</a>
+    </div>
+    <small>© 2026 NEXORA. All rights reserved.</small>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
